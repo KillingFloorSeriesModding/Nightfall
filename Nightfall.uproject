@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{801D2B3B-46A5-2915-6D23-74A756C96083}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "Nightfall",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "Suzie",
+			"Enabled": true
+		}
+	]
+}
