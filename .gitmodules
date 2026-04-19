@@ -1,0 +1,3 @@
+[submodule "Plugins/Suzie"]
+	path = Plugins/Suzie
+	url = https://github.com/trumank/Suzie.git
